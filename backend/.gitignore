@@ -7,7 +7,7 @@ wheels/
 *.egg-info
 *.mo
 test.py
-
+context_files/
 # Virtual environments
 .venv
 .env
